@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.bg{
+
+  height: 100vh;
+  width: 100vw;
+ 
+ background-size: cover; /* Ensures the image covers the whole background */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents repeating */
+  display:flex; /* Optional: helps align content */
+  align-items: center;
+  justify-content: center;
+  background-color: aqua;
+  
+  /*background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("./images/corn.jpg");*/
+
+}
+
+.glass{
+  
+/* From https://css.glass */
+width: 100vw;
+height: 50vh;
+background: rgba(255, 255, 255, 0.86);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(10.9px);
+-webkit-backdrop-filter: blur(10.9px);
+border: 1px solid rgba(255, 255, 255, 0.17);
+
+}
+
+
+.glass-s{
+  /* From https://css.glass */
+width: 50vw;
+height: 50vh;
+background: rgba(255, 255, 255, 0.86);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(10.9px);
+-webkit-backdrop-filter: blur(10.9px);
+border: 1px solid rgba(255, 255, 255, 0.17);
+text-align: center;
+}
+
+
+/* 2. Add Custom Swiper Styles for a Professional Look */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #ffffff !important;
+  background-color: rgba(0, 0, 0, 0.3);
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 9999px; /* Full circle */
+  transition: background-color 0.3s ease;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 20px !important;
+  font-weight: 900 !important;
+}
+
+.swiper-pagination-bullet {
+  width: 12px !important;
+  height: 12px;
+}
